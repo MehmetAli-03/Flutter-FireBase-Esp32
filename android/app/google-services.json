@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "506522806103",
+    "project_id": "toprak3giris",
+    "storage_bucket": "toprak3giris.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506522806103:android:041df28f9020fe4f16c012",
+        "android_client_info": {
+          "package_name": "com.example.toprak_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxI-nGkCbX-O1w0Qk-XH4fjm-Z_fUEAts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
